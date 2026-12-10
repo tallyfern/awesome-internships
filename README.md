@@ -29,6 +29,7 @@ The repository contains useful information for everyone who is looking for a tec
 - [New Grad Applications](https://github.com/SimplifyJobs/New-Grad-Positions) - A curated list of new grad roles (by SimplifyJobs).
 - [Relevant levels.fyi internships list](https://www.levels.fyi/internships/) - A collection of intern roles with salaries.
 - [EU Internships 2024](https://github.com/LorenzoLaCorte/european-tech-internships-2024) - A collection of tech internships around Europe.
+- [SWE Tier List](https://swetierlist.com) - Ranking of 1,588 companies for software engineering internships, with typical intern pay per month ([open dataset](https://github.com/swetierlist/swe-tier-list)).
 
 
 ## How to write CV
